@@ -1,0 +1,20 @@
+{
+  "name": "jetbridge-client",
+  "version": "2.0.0",
+  "description": "LSP server that routes requests to JetBridge IDE instances",
+  "type": "module",
+  "main": "src/index.ts",
+  "scripts": {
+    "start": "bun run src/index.ts",
+    "build": "bun build src/index.ts --compile --outfile dist/jetbridge",
+    "build:debug": "bun build src/index.ts --compile --outfile dist/jetbridge --sourcemap"
+  },
+  "dependencies": {
+    "vscode-languageserver": "^9.0.1",
+    "vscode-languageserver-protocol": "^3.17.5"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "@types/node": "^20.0.0"
+  }
+}

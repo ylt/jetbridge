@@ -1,0 +1,33 @@
+{
+  "name": "jetbridge-lsp",
+  "version": "1.0.0",
+  "description": "LSP bridge to JetBrains IDE PSI for enhanced code intelligence",
+  "author": {
+    "name": "JetBridge"
+  },
+  "license": "MIT",
+  "keywords": ["lsp", "jetbrains", "intellij", "rubymine", "psi", "ruby", "kotlin", "java", "python"],
+  "lspServers": {
+    "jetbridge": {
+      "command": "bun",
+      "args": ["run", "/mnt/c/Users/theup/IdeaProjects/jetbridge/jetbridge-client/src/index.ts"],
+      "extensionToLanguage": {
+        ".rb": "ruby",
+        ".erb": "ruby",
+        ".rake": "ruby",
+        ".gemspec": "ruby",
+        ".kt": "kotlin",
+        ".kts": "kotlin",
+        ".java": "java",
+        ".py": "python",
+        ".pyi": "python",
+        ".js": "javascript",
+        ".jsx": "javascript",
+        ".mjs": "javascript",
+        ".ts": "typescript",
+        ".tsx": "typescript",
+        ".mts": "typescript"
+      }
+    }
+  }
+}
